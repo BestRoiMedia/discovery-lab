@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-13",
+  "cycle": 1,
+  "model": {
+    "cycles": 1,
+    "training_pairs": 49152
+  },
+  "model_sha256": "152122b8f8313962c149e377c48d5eb2d1742e33268a7ddc145ace6b235e4a59",
+  "train_seed_start": 1030000,
+  "test_seed_start": 1040000,
+  "train_seeds": 24,
+  "test_seeds": 120,
+  "training_evaluations": 98304,
+  "test_evaluations_per_method": 491520,
+  "verification_evaluations": 2,
+  "paired": {
+    "adaptive_only": 19,
+    "both": 2,
+    "keep_only": 7,
+    "neither": 92,
+    "p": 0.028959274291992188
+  },
+  "keep": {
+    "best_example": {
+      "Y1_state": "1110011110010010011000111",
+      "Y1_state_throughput": 0.34559778411607706,
+      "Y2_state": "1110011110010110011000111",
+      "Y2_state_throughput": 0.30342205147512974,
+      "best_routing": 0.9163871107859853,
+      "bins": 100,
+      "edges_checked": 3287,
+      "first_hit_index": 3028,
+      "flip_from_left": 14,
+      "method": "keep",
+      "patterns": 4096,
+      "qualified_pairs": 1,
+      "seed": 1040005
+    },
+    "median_best_routing": 0.8376574142075965,
+    "median_qualifying_pairs": 0.0,
+    "runs": 120,
+    "successful_runs": 9,
+    "total_qualifying_pairs": 9
+  },
+  "adaptive": {
+    "best_example": {
+      "Y1_state": "0011000010111011111100011",
+      "Y1_state_throughput": 0.29595056668918573,
+      "Y2_state": "0011000110111011111100011",
+      "Y2_state_throughput": 0.27599790120111417,
+      "best_routing": 0.9502309568125299,
+      "bins": 100,
+      "edges_checked": 3632,
+      "first_hit_index": 2236,
+      "flip_from_left": 8,
+      "method": "adaptive",
+      "patterns": 4096,
+      "qualified_pairs": 2,
+      "seed": 1040071
+    },
+    "median_best_routing": 0.8735278629288818,
+    "median_qualifying_pairs": 0.0,
+    "runs": 120,
+    "successful_runs": 21,
+    "total_qualifying_pairs": 26
+  },
+  "best": {
+    "Y1_state": "0011000010111011111100011",
+    "Y1_state_throughput": 0.29595056668918573,
+    "Y2_state": "0011000110111011111100011",
+    "Y2_state_throughput": 0.27599790120111417,
+    "best_routing": 0.9502309568125299,
+    "bins": 100,
+    "edges_checked": 3632,
+    "first_hit_index": 2236,
+    "flip_from_left": 8,
+    "method": "adaptive",
+    "patterns": 4096,
+    "qualified_pairs": 2,
+    "seed": 1040071
+  },
+  "verified": true,
+  "decision": {
+    "accepted_versions": [
+      "grid-flip-ridge-v1"
+    ],
+    "alpha": 0.0125,
+    "benchmark": {
+      "Y1_state": "0001100011110110110010000",
+      "Y1_state_throughput": 0.27603339966626117,
+      "Y2_state": "0001100011100110110010000",
+      "Y2_state_throughput": 0.26900052019785897,
+      "best_routing": 0.9701722018887675,
+      "flip_from_left": 12,
+      "method": "keep",
+      "seed": 2095
+    },
+    "confirmation": {
+      "adaptive": {
+        "best_example": {
+          "Y1_state": "1111101000100100111100000",
+          "Y1_state_throughput": 0.37084789091653586,
+          "Y2_state": "1111111000100100111100000",
+          "Y2_state_throughput": 0.25979324183326935,
+          "best_routing": 0.9653375022910275,
+          "bins": 100,
+          "edges_checked": 3609,
+          "first_hit_index": 1208,
+          "flip_from_left": 6,
+          "method": "adaptive",
+          "patterns": 4096,
+          "qualified_pairs": 2,
+          "seed": 1050100
+        },
+        "median_best_routing": 0.8767783336723278,
+        "median_qualifying_pairs": 0.0,
+        "runs": 480,
+        "successful_runs": 114,
+        "total_qualifying_pairs": 138
+      },
+      "best": {
+        "Y1_state": "1111101000100100111100000",
+        "Y1_state_throughput": 0.37084789091653586,
+        "Y2_state": "1111111000100100111100000",
+        "Y2_state_throughput": 0.25979324183326935,
+        "best_routing": 0.9653375022910275,
+        "bins": 100,
+        "edges_checked": 3317,
+        "first_hit_index": 1213,
+        "flip_from_left": 6,
+        "method": "keep",
+        "patterns": 4096,
+        "qualified_pairs": 1,
+        "seed": 1050100
+      },
+      "cycle": 1,
+      "keep": {
+        "best_example": {
+          "Y1_state": "1111101000100100111100000",
+          "Y1_state_throughput": 0.37084789091653586,
+          "Y2_state": "1111111000100100111100000",
+          "Y2_state_throughput": 0.25979324183326935,
+          "best_routing": 0.9653375022910275,
+          "bins": 100,
+          "edges_checked": 3317,
+          "first_hit_index": 1213,
+          "flip_from_left": 6,
+          "method": "keep",
+          "patterns": 4096,
+          "qualified_pairs": 1,
+          "seed": 1050100
+        },
+        "median_best_routing": 0.8335751231018036,
+        "median_qualifying_pairs": 0.0,
+        "runs": 480,
+        "successful_runs": 28,
+        "total_qualifying_pairs": 30
+      },
+      "paired": {
+        "adaptive_only": 104,
+        "both": 10,
+        "keep_only": 18,
+        "neither": 348,
+        "p": 6.780884736177502e-16
+      },
+      "test_evaluations_per_method": 1966080,
+      "test_seed_start": 1050000,
+      "test_seeds": 480,
+      "train_seed_start": null,
+      "train_seeds": 0,
+      "training_evaluations": 0,
+      "verification_evaluations": 2,
+      "verified": true
+    },
+    "high": 0.9701722018887675,
+    "high_before": 0.9701722018887675,
+    "policy": "resonator-01",
+    "record": {
+      "Y1_state": "0001100011110110110010000",
+      "Y1_state_throughput": 0.27603339966626117,
+      "Y2_state": "0001100011100110110010000",
+      "Y2_state_throughput": 0.26900052019785897,
+      "best_routing": 0.9701722018887675,
+      "flip_from_left": 12,
+      "method": "keep",
+      "seed": 2095
+    },
+    "robustness": null,
+    "types": [
+      "search"
+    ]
+  },
+  "tolerance": {
+    "error_model": "Independent uniform static offsets per site within \u00b1p% of 0.55, shared between states and rescaled across levels. Pointwise 95% Wilson intervals cover Monte Carlo uncertainty.",
+    "levels": [
+      {
+        "ci95": [
+          0.9925530242771171,
+          1.0
+        ],
+        "pass_rate": 1.0,
+        "passes": 512,
+        "percent": 1
+      },
+      {
+        "ci95": [
+          0.9925530242771171,
+          1.0
+        ],
+        "pass_rate": 1.0,
+        "passes": 512,
+        "percent": 3
+      },
+      {
+        "ci95": [
+          0.9746716344674621,
+          0.9946184283031602
+        ],
+        "pass_rate": 0.98828125,
+        "passes": 506,
+        "percent": 5
+      }
+    ],
+    "min_routing": 0.95023095681253,
+    "min_transmission": 0.27599790120111417,
+    "nominal_pass": true,
+    "nominal_verified": true,
+    "samples": 512,
+    "seed": 92699554217985,
+    "simulation": true
+  }
+}

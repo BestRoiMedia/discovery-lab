@@ -1,0 +1,15 @@
+{
+  "experiment": "resonator-switch-01",
+  "version": "0.1.0",
+  "side": 5, "detuning": 0.55, "link": 0.55, "loss": 0.035,
+  "seed_start": 1000, "seeds": 12, "words_per_method_per_seed": 4096,
+  "methods": ["random", "keep", "learn"],
+  "batch_pairs": 32, "warmup_pairs": 128,
+  "random_anchor_rate": 0.20, "random_learned_flip_rate": 0.20,
+  "prior_count": 4, "prior_reward": 0.10,
+  "transmission_floor": 0.25, "routing_floor": 0.90,
+  "primary_outcome": "At least one qualifying one-bit pair among all observed states per seed and method.",
+  "secondary_outcome": "Number of qualifying pairs, time to first hit measured in evaluations, strongest routing at the transmission floor, elapsed time.",
+  "decision": "Compare learned flips against keep with random flips. Treat differences as exploratory. If hit rate saturates, assess other endpoints on fresh seeds in a new experiment.",
+  "comparison": "Every arm proposes pairs, stores all scores, and checks additional neighbors. All share the first 128 random pairs for each seed. Learned reward is the absolute change in the Y1 share multiplied by the weaker throughput divided by the floor, capped at one for the throughput weight."
+}
